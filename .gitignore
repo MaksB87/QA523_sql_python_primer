@@ -1,0 +1,4 @@
+# ignore environment files
+.env
+# ignore compiled files
+*.pyc
